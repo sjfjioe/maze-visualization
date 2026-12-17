@@ -1,0 +1,3 @@
+#include "maze_art.h"
+
+IDB_MAZE_BANNER BITMAP "maze-banner.bmp"
